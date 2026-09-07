@@ -1,0 +1,2 @@
+{"event":"user","task":"Create hello.txt containing exactly ok"}
+{"event":"failure","error":"deterministic model failure"}

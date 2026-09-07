@@ -1,0 +1,17 @@
+{
+  "name": "harness-from-scratch",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "node --experimental-strip-types src/cli.ts allow",
+    "human-allow": "node --experimental-strip-types src/cli.ts human-allow",
+    "live": "node --experimental-strip-types src/cli.ts live",
+    "memory": "node --experimental-strip-types src/cli.ts memory",
+    "resume": "node --experimental-strip-types src/cli.ts resume",
+    "tui": "node --experimental-strip-types src/cli.ts tui",
+    "test": "node --experimental-strip-types --test test/harness.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

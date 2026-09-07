@@ -1,0 +1,15 @@
+{"event":"user","task":"Remember the proof bytes in episode memory, then create hello.txt containing exactly ok"}
+{"event":"memory","step":1,"op":"remember","kind":"episode","key":"proof-bytes","value":"ok"}
+{"event":"memory","step":1,"op":"remember","kind":"working","key":"scratch","value":"temp-only"}
+{"event":"memory","step":1,"op":"remember","kind":"durable","key":"proof-bytes","value":"durable-not-used-for-write"}
+{"event":"memory","step":1,"op":"recall","kind":"episode","key":"proof-bytes","value":"ok","found":true}
+{"event":"model_decision","step":1,"decision":{"kind":"tool","tool":"write_file","arguments":{"path":"hello.txt","content":"ok"}}}
+{"event":"tool_request","step":1,"tool":"write_file","path":"/workspace/harness-from-scratch/workspace/hello.txt","content":"ok"}
+{"event":"approval","step":1,"result":"allow"}
+{"event":"observation","step":1,"content":"{\"path\":\"/workspace/harness-from-scratch/workspace/hello.txt\",\"content\":\"ok\"}"}
+{"event":"memory","step":2,"op":"recall","kind":"episode","key":"proof-bytes","value":"ok","found":true}
+{"event":"memory","step":2,"op":"recall","kind":"working","key":"scratch","value":"temp-only","found":true}
+{"event":"memory","step":2,"op":"recall","kind":"durable","key":"proof-bytes","value":"durable-not-used-for-write","found":true}
+{"event":"model_decision","step":2,"decision":{"kind":"stop","answer":"hello.txt contains exactly ok (recalled from episode memory)"}}
+{"event":"proof","path":"/workspace/harness-from-scratch/workspace/hello.txt","expectedHex":"6f6b","actualHex":"6f6b","exactBytes":true}
+{"event":"stop","step":2,"answer":"hello.txt contains exactly ok (recalled from episode memory)"}
