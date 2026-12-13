@@ -8,7 +8,7 @@ This repo is that loop in Node 22 with zero third-party packages. Part 1 proves 
 
 You get a FakeModel path that needs no API key, plus an optional live OpenAI-compatible guest on the same Allow, write, and byte-check path. The model never writes the disk and never decides that the run succeeded.
 
-**Hold:** the companion X article stays unpublished until Ashish cuts it. This tree is the runnable tutorial.
+[The companion X article](https://x.com/BuiltinMind/status/2100341284900852197?a=k60VKOH1BK0bLyOeg3E&s=20).
 
 ---
 
